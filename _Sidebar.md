@@ -1,4 +1,4 @@
-[[[🏠 Home]]](https://github.com/olive-day/docs/wiki)
+[[[🏠 Home]]](/olive-day/docs/wiki/Home)
 ===
 ## ✍🏻 설계 산출물
 - [[Conventions]]

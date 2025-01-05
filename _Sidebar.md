@@ -10,3 +10,13 @@
 ## 🖥️ 구현 산출물
 - [[개발 환경]]
 - [[공통 모듈]]
+
+## 📚 공부
+<details>
+  <summary>
+    📌 Topic
+  </summary>
+  <ul>
+    <li><a href="https://github.com/olive-day/docs/discussions/1">동시성(concurrency) 및 비동기(async)</li>
+  </ul>
+</details>

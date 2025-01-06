@@ -18,5 +18,6 @@
   </summary>
   <ul>
     <li><a href="https://github.com/olive-day/docs/discussions/1">동시성(concurrency) 및 비동기(async)</li>
+    <li><a href="https://github.com/olive-day/docs/discussions/2">비동기 메시징 시스템</li>
   </ul>
 </details>
